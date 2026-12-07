@@ -45,10 +45,6 @@ grid_navigation:
       excerpt: Me? Not A Robot! AI T-shirts
       cta: Browse T-Shirts
       url: 'https://not-a-robot.me/'
-    - title: amaizing.art
-      excerpt: GenAI projects
-      cta: Explore
-      url: 'https://amaizing.art/'
     - title: Social Recommendator
       excerpt: AI based social recommendations generator
       cta: Visit
@@ -57,18 +53,6 @@ grid_navigation:
       excerpt: AI news link blog and AI T-shirts
       cta: Read
       url: 'https://strangelove-ai.com/'
-    - title: AI Puppy Trainer
-      excerpt: AI Puppy Trainer chatbot
-      cta: Try now
-      url: 'https://puppytrainer.ai'
-    - title: AI Puppy Parenting
-      excerpt: AI Puppy Parenting chatbot
-      cta: Learn
-      url: 'https://puppyparenting.ai'
-    - title: AI Dream Interpretation
-      excerpt: Explore the symbols and stories in your dreams with AI
-      cta: Explore
-      url: 'https://ai.dreaminterpretation.me'
     - title: Short Back Focus
       excerpt: Free micro stock photography collection.
       cta: Discover
